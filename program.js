@@ -1,4 +1,5 @@
 let mathEnforcer = {
+    //version 1.01
     addFive: function (num) {
         if (typeof(num) !== 'number') {
             return undefined;
