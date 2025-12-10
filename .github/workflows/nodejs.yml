@@ -1,0 +1,25 @@
+name: Node.js CI
+
+on:
+  push:        # run on every push
+    branches:
+      - "**"   # all branches
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'   # or 18/16 depending on your project
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Run tests
+        run: npm test
