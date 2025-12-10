@@ -2,8 +2,8 @@
   "name": "02.-test-two",
   "version": "1.0.0",
   "main": "domUtils.js",
-  "scripts": {
-    "test": "mocha"
+ "scripts": {
+    "test": "mocha --reporter spec"
   },
   "keywords": [],
   "author": "",
