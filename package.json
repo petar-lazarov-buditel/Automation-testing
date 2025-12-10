@@ -1,0 +1,17 @@
+{
+  "name": "02.-test-two",
+  "version": "1.0.0",
+  "main": "domUtils.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chai": "^6.2.1",
+    "jsdom": "^27.3.0",
+    "mocha": "^11.7.5"
+  }
+}
